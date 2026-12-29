@@ -1,0 +1,10 @@
+Django
+djangorestframework
+django-cors-headers
+torch
+torchvision
+timm
+grad-cam
+opencv-python-headless
+Pillow
+numpy
